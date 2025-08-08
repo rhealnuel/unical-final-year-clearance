@@ -20,7 +20,31 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: white;
+  color: black;
   font-family: Arial, Helvetica, sans-serif;
+}
+/* .input {
+  @apply w-full border rounded px-3 py-2 outline-none focus:ring focus:ring-blue-300;
+} */
+
+/* toast.css */
+.custom-toast {
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-radius: 12px !important;
+  box-shadow: 0 8px 16px rgba(16, 185, 129, 0.3);
+  color: white;
+  padding: 16px !important;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+
+.custom-toast-body {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.custom-progress-bar {
+  background: #34d399 !important;
 }
